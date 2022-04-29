@@ -1,0 +1,5 @@
+This package uses the `l3regex` package from the `expl3` (LaTeX3 Programming Layer) to parse and highlight source code and demos. It is more powerful than `listings` package, and more easy to use than `minted` package. But it is slower than both of them. Therefore in LuaTeX the package provides another way to highlight code: using `LPeg` (Parsing Expression Grammars for Lua). `LPeg` is much more powerful and faster than `l3regex`.
+
+***
+
+这个宏包使用 LaTeX3 编程框架里的 `l3regex` 解析和高亮代码。这比 `listings` 宏包更加强大，而比 `minted` 宏包更加易用。在 LuaTeX 中还可以用 `LPeg` 解析和高亮代码，速度更快，功能更强大。
