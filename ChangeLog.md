@@ -1,3 +1,5 @@
+# 2023-02-11: Version 2023A
+  - add \fakeverb which can be put into other commands
 # 2022-04-29: Version 2022E
   - implement real verbatim environment (#1,#5)
   - reset parskip inside `\dochighinput` (#4)
