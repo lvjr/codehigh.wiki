@@ -5,7 +5,7 @@
   - add `\fakeverb` which can be put into other commands (#11)
 
 # 2022-04-29: Version 2022E
-  - implement real verbatim environment (#1,#5)
+  - implement real verbatim environment (#1, #5)
   - reset parskip inside `\dochighinput` (#4)
   - add `\SetCodeHighTracing` command
 
