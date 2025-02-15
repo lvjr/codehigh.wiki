@@ -1,3 +1,11 @@
+# 2025-02-15: Version 2025B
+
+- add benchmark tests and publish results to github pages
+- reduce `l3regex` dependencies to increase performance (#18)
+- remove `varwidth` warnings from `\color` commands in it (#19)
+- fix wrong results when tracing log function (#20)
+- use `^^J` instead of `^^M` in stored code (#21)
+
 # 2025-01-04: Version 2025A
 
 - fix underfull hbox warnings from codehigh environment (#16)
