@@ -1,3 +1,10 @@
+# 2025-02-21: Version 2025C
+
+- support pdftex utf8 characters in `codehigh` and `demohigh` (#22)
+- support pdftex utf8 characters in `\fakeverb` (#24)
+- fix missing space characters in previous release (#23)
+- add `codehigh*` and `demohigh*` environments (#25)
+
 # 2025-02-15: Version 2025B
 
 - add benchmark tests and publish results to github pages
